@@ -2267,7 +2267,7 @@
       /* [width, length, label, options?] — options { reserve:false } mark a size too small for the kept
          price / barcode strip: choosing it switches the strip off, and choosing a normal size afterwards
          switches it back on, unless the user has touched the switch in between (or loaded a record) */
-      var PRESETS = [ [6.5,10,'6.5 × 10'], [6,9,'6 × 9'], [8,12,'8 × 12'], [10,16,'10 × 16'], [12,18,'12 × 18'], [5,5,'5 × 5', { reserve:false, tag:'compact' }] ];
+      var PRESETS = [ [10,6.8,'10 × 6.8'], [8.5,12.5,'8.5 × 12.5'], [9,6,'9 × 6'], [6.5,10,'6.5 × 10'] ];
       var reserveAutoOff = false;
       function setReserve(on){
         state.reserveFooter = on;
